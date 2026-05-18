@@ -341,6 +341,15 @@ section {
   align-items: flex-start;
 }
 
+#work {
+  scroll-margin-top: 8rem;
+}
+
+#skills {
+  margin-top: 2rem;
+  scroll-margin-top: 8rem;
+}
+
 .section-number {
   color: var(--accent);
   font-size: 0.62rem;
